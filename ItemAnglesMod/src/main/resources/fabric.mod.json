@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "itemangles",
+  "version": "${version}",
+  "name": "Item Angles",
+  "description": "Client-side first-person item angle controls for main hand and offhand.",
+  "authors": [
+    "Patri"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ro.patri.itemangles.ItemAnglesClient"
+    ]
+  },
+  "mixins": [
+    "itemangles.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
